@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     kotlin("multiplatform")
     id("com.android.library")
-    id("com.google.devtools.ksp") version "2.3.4"
+    id("com.google.devtools.ksp") version "2.3.6"
     id("kotlinx-serialization")
     id("de.jensklingenberg.ktorfit") version "2.7.2"
 }
@@ -14,7 +14,7 @@ ktorfit {
 }
 
 version = "1.0"
-val ktorVersion = "3.3.3"
+val ktorVersion = "3.4.1"
 val ktorfitVersion = "2.7.2"
 
 kotlin {
@@ -61,6 +61,10 @@ kotlin {
         val iosMain by getting
         val macosX64Main by getting
     }
+}
+
+ktorfit {
+    compilerPluginVersion.set("2.3.3")
 }
 
 android {
