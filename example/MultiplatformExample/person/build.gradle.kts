@@ -10,7 +10,7 @@ version = "1.0"
 val ktorVersion = "3.3.3"
 
 kotlin {
-    jvmToolchain(11)
+    jvmToolchain(21)
     applyDefaultHierarchyTemplate()
 
     jvm()
