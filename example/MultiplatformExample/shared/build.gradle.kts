@@ -35,6 +35,10 @@ kotlin {
 
     sourceSets {
         val commonMain by getting {
+            // Here you can configure all Kotlin source sets.
+            // For example, to add an additional source directory.
+            kotlin.srcDir(project.layout.projectDirectory.dir("src/additionalSources/kotlin"))
+
             dependencies {
                 implementation(project(":person"))
                 implementation("de.jensklingenberg.ktorfit:ktorfit-lib:$ktorfitVersion")
